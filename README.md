@@ -139,9 +139,101 @@ They renew. They stay engaged. They refer others. They've gone from someone who 
 
 **Visual references** *(starting points, not mandates):*
 - **TurboTax** — guided flow, progress indicators, "you're in good hands"
-- **Monarch Money** — clean financial dashboard, clear status, proactive surfacing
 - **Stripe** — sophisticated, capable, nothing wasted
 - **Linear** — fast, opinionated, trusted by people who know what they're doing
+
+---
+
+## What We Need From the User — and When
+
+Every tool Tugboat provides is only as good as what we know about the user's situation. This section describes the information inputs that power each value prop, organized by a simple principle:
+
+**Minimum viable** — the least we need to deliver something genuinely useful.  
+**Enrichment** — additional inputs that make the help more specific, more powerful, and harder to get anywhere else.
+
+The UX implication: we should never gatekeep value behind a complete profile. Show something real with the minimum. Let the enrichment be a natural pull — the user *wants* to give us more once they've seen what we do with a little.
+
+---
+
+### Claim Support
+
+**Minimum viable:**
+- What type of loss *(fire, water, wind, etc.)*
+- Where they are in the process *(haven't filed / filed and waiting / stuck or denied)*
+- A plain-language description of what happened and what the issue is
+
+With just these three things, we can orient the user, tell them what phase they're in, explain what typically happens next, and start surfacing the right questions to ask their adjuster. That's more than most people get anywhere.
+
+**Enrichment — adds meaningful specificity:**
+- **Policy upload** — unlocks coverage analysis specific to their actual contract. Without it, guidance is based on general knowledge. With it, we can cite their exact policy language back at the insurer.
+- **Carrier / adjuster name** — we have documented performance data by carrier. Knowing who they're dealing with changes the strategic guidance.
+- **Claim number** — ties everything together, enables tracking, makes communications more precise.
+- **Adjuster correspondence** *(emails, letters forwarded or uploaded)* — lets us read the insurer's actual position, identify what they're doing, and draft a direct response.
+- **Contractor or repair estimates** — enables estimate comparison; turns a vague dispute into a documented dollar gap.
+- **Photos of damage** — evidence. Supports documentation, supports the narrative, strengthens any communication we draft.
+- **ALE / housing situation** *(if displaced)* — if they're out of their home, there's a whole additional coverage area in play. Knowing this unlocks guidance specific to additional living expenses.
+- **Prior claim history on the property** — context that affects carrier behavior and strategy.
+
+---
+
+### Estimate Comparison
+
+**Minimum viable:**
+- Two estimates in any uploadable format *(PDF, photo of a printout, etc.)*
+
+That's it. Two documents and we can run the comparison, identify the line-item gaps, and generate an advocacy letter. The tool works the moment those two files exist.
+
+**Enrichment:**
+- **Policy upload** — lets us flag if specific line items are explicitly covered or excluded, making the advocacy letter more precise.
+- **Carrier correspondence** — if the insurer has already given a written reason for their number, we can address it directly in the letter rather than generally.
+- **Claim status context** *(supplement vs. initial dispute vs. denial response)* — changes the tone and legal framing of the output document.
+- **State** — contractor licensing requirements, insurance regulations, and claims-handling rules vary by state. Knowing it sharpens the letter.
+
+---
+
+### Policy Checker / Analyzer
+
+**Minimum viable:**
+- The policy document *(PDF or image)*
+
+One upload. We can read it, translate it, surface the gaps, flag the risks, and tell them things about their own coverage they almost certainly didn't know. High value from a single input.
+
+**Enrichment:**
+- **Property address** — lets us factor in state-specific regulations, local disaster risk, and whether their coverage levels are appropriate for the area.
+- **Property type and ownership** *(homeowner / renter / landlord)* — changes what matters. A renter doesn't need dwelling coverage analysis. A landlord has liability exposure a homeowner doesn't.
+- **Estimated property value / rebuild cost** — lets us assess whether the dwelling coverage limit is actually adequate. This is one of the most common and costly gaps.
+- **Prior claim history** — carriers can and do use claim history to limit coverage or non-renew. Knowing it adds context.
+- **Mortgage / lender** *(if applicable)* — lender-placed insurance requirements affect what coverage is legally required; gaps here have financial consequences beyond just the claim.
+- **Comparable policy** *(if shopping)* — enables side-by-side comparison and specific upgrade/downgrade analysis.
+
+---
+
+### Home Inventory
+
+**Minimum viable:**
+- Photos of a room — any room, any quality
+
+Point the camera, take a photo, and the AI starts cataloging. The user doesn't need to know what to document, doesn't need to fill out a form, doesn't need a spreadsheet. The act of taking a photo *is* the act of documenting. That's the minimum and it already delivers.
+
+**Enrichment:**
+- **More rooms / more photos** — coverage compounds. One room of documentation is better than none. Every room is better than one.
+- **Receipts or purchase records** *(uploaded or linked)* — adds cost basis to items, strengthens valuation in a claim, harder for a carrier to dispute.
+- **Brand / model confirmation** — the AI makes a best guess. User confirmation or correction improves accuracy and defensibility.
+- **Condition notes** — age and condition affect actual cash value vs. replacement cost calculations. A note goes a long way.
+- **Serial numbers** *(for high-value electronics, appliances)* — the difference between a fast settlement and a prolonged dispute on big-ticket items.
+- **Property-level context** *(square footage, year built, major renovations)* — helps connect the inventory to the broader coverage picture.
+
+---
+
+### The Layering Principle
+
+Across all of these, the pattern is the same:
+
+1. **Start with almost nothing.** A loss type, a policy PDF, two photos. Deliver something real immediately.
+2. **Show what more would unlock.** Don't ask for everything upfront — surface the next most valuable input at the moment it becomes relevant. After the policy analysis, *then* ask for their property value. After the first room inventory, *then* show them how complete their coverage would be if they did the rest.
+3. **Never make completion feel like a prerequisite.** The user who uploads one photo and gets a partial inventory is better off than the user who was shown a 12-step form and closed the tab.
+
+The enrichment inputs aren't onboarding steps. They're invitations that happen at the right moment, with the right context, when the user can see exactly why you're asking.
 
 ---
 
