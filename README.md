@@ -12,10 +12,7 @@ This is your orientation brief. It covers who our users are, what they come for,
 
 **Your goal:** design the user journeys, onboarding flows, and visual/interaction direction for a full-code rebuild of the Tugboat platform. We're giving you a near-blank slate. What exists today is functional but bare — more spreadsheet than product.
 
-The vision is **TurboTax**: opinionated, guided, active, intelligent.  
-Not a chatbot.  
-Not a portal.  
-An experience that knows where you are, knows what you need next, and pulls it to you.
+The vision is an experience that knows where you are, knows what you need next, and pulls it to you.
 
 ---
 
