@@ -1,3 +1,5 @@
+https://docs.google.com/presentation/d/1Gwpx8CZM-JW7mwkW6p9HFmbJE3Y2mPJjO4UvRsiXhKU/edit?usp=sharing
+
 # Tugboat — UX Design Brief
 ### D2C User Segments & Journey
 **For:** Jim — Head of Product Design  
